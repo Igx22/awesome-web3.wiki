@@ -43,6 +43,7 @@ Consensus Docs https://github.com/ethereum/consensus-specs
 ## web3
 
 web3 and decentralization https://ethereum.org/en/developers/docs/web2-vs-web3/
+Metamask API https://docs.metamask.io/guide/rpc-api.html
 
 
 ## blockchain
