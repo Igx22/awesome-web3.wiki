@@ -26,7 +26,11 @@ Code Examples https://solidity-by-example.org/
 
 Language Docs https://docs.soliditylang.org/en/v0.8.11/introduction-to-smart-contracts.html
 
-Tier1 Lessons (Free) https://www.youtube.com/watch?v=hMwdd664_iw&list=PLO5VPQH6OWdULDcret0S0EYQ7YcKzrigz
+Tier1 Lessons (Free) 
+
+Solidity 0.5 https://www.youtube.com/playlist?list=PLO5VPQH6OWdULDcret0S0EYQ7YcKzrigz
+
+Solidity 0.8 new features https://www.youtube.com/playlist?list=PLO5VPQH6OWdVQwpQfw9rZ67O6Pjfo6q-p
 
 Tier2 Lessons (<100usd) https://www.udemy.com/course/blockchain-developer/
 
