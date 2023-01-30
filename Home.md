@@ -36,13 +36,19 @@ Solidity 0.5 https://www.youtube.com/playlist?list=PLO5VPQH6OWdULDcret0S0EYQ7YcK
 
 Solidity 0.8 new features https://www.youtube.com/playlist?list=PLO5VPQH6OWdVQwpQfw9rZ67O6Pjfo6q-p
 
-Tier2 Lessons (<100usd) https://www.udemy.com/course/blockchain-developer/
+Tier1 Lessons (<100usd) https://www.udemy.com/course/blockchain-developer/
 
-https://www.udemy.com/course/advanced-solidity-understanding-and-optimizing-gas-costs/?src=sac&kw=advanced+solidity
+Tier1 Lessons https://www.udemy.com/course/advanced-solidity-understanding-and-optimizing-gas-costs/?src=sac&kw=advanced+solidity
+Tier1 Lessons https://www.udemy.com/course/advanced-solidity-yul-and-assembly/?src=sac&kw=advanced+solidity
 
-https://www.udemy.com/course/advanced-solidity-yul-and-assembly/?src=sac&kw=advanced+solidity
+### Tier2
 
-Tier3 Lessons (<8k usd) https://www.rareskills.io/
+
+Solidity iterable mapping with efficient CRUD (add/update/remove/iterate)
+1 https://medium.com/robhitchens/solidity-crud-part-1-824ffa69509a
+2 https://medium.com/robhitchens/solidity-crud-part-2-ed8d8b4f74ec
+
+Lessons (<8k usd) https://www.rareskills.io/
 
 ## ethereum
 
