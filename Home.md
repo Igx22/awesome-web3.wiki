@@ -1,7 +1,5 @@
 # awesome-web3
 
-
-
 ## node.js & Typescript
 
 Basics https://learnxinyminutes.com/docs/typescript/
@@ -10,19 +8,21 @@ Tier1 Paid Course https://codewithmosh.com/p/the-complete-node-js-course
 
 JS Language Docs https://javascript.info/
 
-Typescript Language Docs https://www.typescriptlang.org/docs/handbook/intro.html
-
-NodeJS VM for Typescript https://github.com/TypeStrong/ts-node
-
 NPM Basics https://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/
 
 ORMs https://blog.logrocket.com/node-js-orms-why-shouldnt-use/
 
 ## typescript
 
+Typescript Language Docs https://www.typescriptlang.org/docs/handbook/intro.html
+
 TS best practices https://itnext.io/mastering-typescript-21-best-practices-for-improved-code-quality-2f7615e1fdc3#4740
 
+NodeJS VM for Typescript https://github.com/TypeStrong/ts-node
+
 ## solidity
+
+### Solidity Tier1
 
 Basics https://learnxinyminutes.com/docs/solidity/
 
@@ -41,7 +41,7 @@ Tier1 Lessons (<100usd) https://www.udemy.com/course/blockchain-developer/
 Tier1 Lessons https://www.udemy.com/course/advanced-solidity-understanding-and-optimizing-gas-costs/?src=sac&kw=advanced+solidity
 Tier1 Lessons https://www.udemy.com/course/advanced-solidity-yul-and-assembly/?src=sac&kw=advanced+solidity
 
-### Tier2
+### Solidity Tier2
 
 
 Solidity iterable mapping with efficient CRUD (add/update/remove/iterate)
