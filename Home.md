@@ -18,6 +18,10 @@ NPM Basics https://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/
 
 ORMs https://blog.logrocket.com/node-js-orms-why-shouldnt-use/
 
+## typescript
+
+TS best practices https://itnext.io/mastering-typescript-21-best-practices-for-improved-code-quality-2f7615e1fdc3#4740
+
 ## solidity
 
 Basics https://learnxinyminutes.com/docs/solidity/
