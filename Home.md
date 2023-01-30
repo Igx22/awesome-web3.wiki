@@ -55,6 +55,10 @@ Metamask API https://docs.metamask.io/guide/rpc-api.html
 Metamask API Playground https://metamask.github.io/api-playground/api-documentation/
 
 
+## bizdev
+
+Tier1 crypto startup school (Free) https://a16z.com/crypto-startup-school/
+
 ## blockchain
 
 Tier1
