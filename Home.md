@@ -1,9 +1,4 @@
-# awesome-web3
-
-
-## node.js & Typescript
-
-Basics https://learnxinyminutes.com/docs/typescript/
+# node.js & js
 
 Tier1 Paid Course https://codewithmosh.com/p/the-complete-node-js-course
 
@@ -13,7 +8,9 @@ NPM Basics https://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/
 
 ORMs https://blog.logrocket.com/node-js-orms-why-shouldnt-use/
 
-## typescript
+# typescript
+
+Basics https://learnxinyminutes.com/docs/typescript/
 
 Typescript Language Docs https://www.typescriptlang.org/docs/handbook/intro.html
 
@@ -34,9 +31,9 @@ Convert callback to a promise
 https://zellwk.com/blog/converting-callbacks-to-promises/#:~:text=To%20convert%20a%20callback%20into,need%20to%20return%20a%20promise.&text=You%20run%20the%20code%20with,..%20%7D)%20%7D)%20%7D
 
 
-## solidity
+# solidity
 
-### Solidity Tier1
+## Solidity Tier1
 
 Basics https://learnxinyminutes.com/docs/solidity/
 
@@ -55,7 +52,7 @@ Tier1 Lessons (<100usd) https://www.udemy.com/course/blockchain-developer/
 Tier1 Lessons https://www.udemy.com/course/advanced-solidity-understanding-and-optimizing-gas-costs/?src=sac&kw=advanced+solidity
 Tier1 Lessons https://www.udemy.com/course/advanced-solidity-yul-and-assembly/?src=sac&kw=advanced+solidity
 
-### Solidity Tier2
+## Solidity Tier2
 
 
 Solidity iterable mapping with efficient CRUD (add/update/remove/iterate)
@@ -64,24 +61,24 @@ Solidity iterable mapping with efficient CRUD (add/update/remove/iterate)
 
 Lessons (<8k usd) https://www.rareskills.io/
 
-## ethereum
+# ethereum
 
 Consensus Docs https://github.com/ethereum/consensus-specs
 
-## web3
+# web3
 
 web3 and decentralization https://ethereum.org/en/developers/docs/web2-vs-web3/
 Metamask API https://docs.metamask.io/guide/rpc-api.html
 Metamask API Playground https://metamask.github.io/api-playground/api-documentation/
 
 
-## bizdev
+# bizdev
 
 Tier1 crypto startup school (Free) https://a16z.com/crypto-startup-school/
 
-## blockchain
+# blockchain
 
-Tier1
+## blockchain Tier1
 
 BlockChain Basics 1 https://medium.com/techskill-brew/what-is-blockchain-technology-part-1-blockchain-basics-e44847198c94
 
@@ -105,6 +102,6 @@ Tier1 How ethereum works (Russian) https://vas3k.ru/blog/ethereum/
 
 Tier1 Lessons (with Heavy money focus) - Blockchain And money https://www.youtube.com/playlist?list=PLUl4u3cNGP63UUkfL0onkxF6MYgVa04Fn
 
-Tier2
+## blockchain Tier2
 
 Sharding Intro https://medium.com/nearprotocol/the-authoritative-guide-to-blockchain-sharding-part-1-1b53ed31e060
