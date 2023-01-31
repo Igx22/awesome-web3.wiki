@@ -1,5 +1,6 @@
 # awesome-web3
 
+
 ## node.js & Typescript
 
 Basics https://learnxinyminutes.com/docs/typescript/
@@ -19,6 +20,19 @@ Typescript Language Docs https://www.typescriptlang.org/docs/handbook/intro.html
 TS best practices https://itnext.io/mastering-typescript-21-best-practices-for-improved-code-quality-2f7615e1fdc3#4740
 
 NodeJS VM for Typescript https://github.com/TypeStrong/ts-node
+
+default parameters and optional parameters https://www.typescripttutorial.net/typescript-tutorial/typescript-default-parameters/
+
+re-throw an exception
+https://stackoverflow.com/questions/42754270/re-throwing-exception-in-nodejs-and-not-losing-stack-trace
+
+parseInt vs Number()\
+1 https://thisthat.dev/number-constructor-vs-parse-int/ \
+2 https://journal.artfuldev.com/what-you-risk-when-using-number-to-parse-an-integer-from-a-string-in-typescript-ee5c4d2f484d
+
+Convert callback to a promise
+https://zellwk.com/blog/converting-callbacks-to-promises/#:~:text=To%20convert%20a%20callback%20into,need%20to%20return%20a%20promise.&text=You%20run%20the%20code%20with,..%20%7D)%20%7D)%20%7D
+
 
 ## solidity
 
