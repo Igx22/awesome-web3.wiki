@@ -1,3 +1,12 @@
+# cryptography
+
+rsa sign and validate demo app
+https://kjur.github.io/jsrsasign/sample/sample-rsasign.html
+
+rsa signature vs encryption
+https://www.cs.cornell.edu/courses/cs5430/2015sp/notes/rsa_sign_vs_dec.php
+
+
 # node.js & js
 
 Tier1 Paid Course https://codewithmosh.com/p/the-complete-node-js-course
@@ -7,6 +16,11 @@ JS Language Docs https://javascript.info/
 NPM Basics https://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/
 
 ORMs https://blog.logrocket.com/node-js-orms-why-shouldnt-use/
+
+
+node library stack for microservices
+https://traveling-coderman.net/code/node-architecture/introduction/
+
 
 # typescript
 
@@ -29,6 +43,15 @@ parseInt vs Number()\
 
 Convert callback to a promise
 https://zellwk.com/blog/converting-callbacks-to-promises/#:~:text=To%20convert%20a%20callback%20into,need%20to%20return%20a%20promise.&text=You%20run%20the%20code%20with,..%20%7D)%20%7D)%20%7D
+
+
+a || b  VS a ?? b
+https://indepth.dev/posts/1300/double-question-marks-typescript-3-7-nullish-coalescing
+
+utils.promisify
+1 https://www.freecodecamp.org/news/write-your-own-promisify-function-from-scratch/ \
+2 https://stackoverflow.com/questions/44540022/is-there-any-way-to-inherit-method-signature-with-util-promisify-on-typescript \
+3 https://dev.to/_gdelgado/implement-a-type-safe-version-of-node-s-promisify-in-7-lines-of-code-in-typescript-2j34 \
 
 
 # solidity
@@ -66,6 +89,12 @@ Solidity iterable mapping with efficient CRUD (add/update/remove/iterate)
 # ethereum
 
 Consensus Docs https://github.com/ethereum/consensus-specs
+
+ercrecover, eth private key signing (EIP-712, personal_sign)
+https://soliditydeveloper.com/ecrecover
+
+public key recovery from a message signature, 
+https://bitcoin.stackexchange.com/questions/38351/ecdsa-v-r-s-what-is-v
 
 # web3
 
