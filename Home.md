@@ -7,6 +7,22 @@ rsa signature vs encryption
 https://www.cs.cornell.edu/courses/cs5430/2015sp/notes/rsa_sign_vs_dec.php
 
 
+## Elliptic Curve Cryptography explanation (ECC)
+https://blog.boot.dev/cryptography/elliptic-curve-cryptography \
+https://arstechnica.com/information-technology/2013/10/a-relatively-easy-to-understand-primer-on-elliptic-curve-cryptography/2/ \
+No way to encrypt with public key https://crypto.stackexchange.com/questions/45040/can-elliptic-curve-cryptography-encrypt-with-public-key-and-decrypt-with-private \
+No way to encrypt with public key  https://crypto.stackexchange.com/questions/72318/is-there-any-asymmetric-encryption-algorithm-for-eliptic-curvesecp256k1-withou?noredirect=1&lq=1 \
+ECIES way to encryp with public key (exotic?) https://en.wikipedia.org/wiki/Integrated_Encryption_Scheme
+ECIES https://www.nominet.uk/how-elliptic-curve-cryptography-encryption-works/ \
+ECDH encrypt/decrypt https://stackoverflow.com/questions/29721721/cms-encrypt-using-ecdh-key?noredirect=1&lq=1
+
+
+## cryto tricks
+
+Rotate key pairs via onchain rollups https://blog.ceramic.network/key-revocation-in-self-certifying-protocols/
+
+Partially hashed passwords (one time passwords via hash chain) https://github.com/didkovsky/phpwd
+
 # node.js & js
 
 Tier1 Paid Course https://codewithmosh.com/p/the-complete-node-js-course
