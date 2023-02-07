@@ -1,5 +1,17 @@
 # cryptography
 
+## crypto primitives
+1 one way hash (i.e md5/sha1), salt hash, hmac \
+2 symmetric encryption (i.e. AES) \
+3 asymmetric encryption, PKI (i.e. RSA, ECC) \
+usually applied only to symmetric secret key
+4 shamir's key split (n of m);  \
+f(slitKey, 5, 2) -> [key1,key2,key3,key4,key5] ; -> only 2 keys are needed so that key2, key3 -> slitKey \
+5 diffie-hellman ( tempKey generation based on 2 public keys ) \
+5.1 X3DH - Triple Diffie Hellman \
+6 zero knowledge proofs (very limited) \
+7 double-ratchet ( temp keychain with forward\backward security) \
+
 rsa sign and validate demo app
 https://kjur.github.io/jsrsasign/sample/sample-rsasign.html
 
