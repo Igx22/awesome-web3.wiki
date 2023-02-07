@@ -37,6 +37,12 @@ ORMs https://blog.logrocket.com/node-js-orms-why-shouldnt-use/
 node library stack for microservices
 https://traveling-coderman.net/code/node-architecture/introduction/
 
+typescript unit tests and assertions and mocks done right
+https://www.testim.io/blog/mocha-for-typescript-testing/
+
+assertions with chai
+https://stackoverflow.com/questions/21396524/what-is-the-difference-between-assert-expect-and-should-in-chai
+
 
 # typescript
 
@@ -88,6 +94,9 @@ Solidity 0.8 new features https://www.youtube.com/playlist?list=PLO5VPQH6OWdVQwp
 
 Tier1 Lessons (<100usd) https://www.udemy.com/course/blockchain-developer/
 
+
+upgradable contracts https://docs.openzeppelin.com/upgrades-plugins/1.x/api-hardhat-upgrades
+
 ## Solidity Tier2
 
 Tier1 Lessons  (<100usd) https://www.udemy.com/course/advanced-solidity-understanding-and-optimizing-gas-costs/?src=sac&kw=advanced+solidity
@@ -111,6 +120,18 @@ https://soliditydeveloper.com/ecrecover
 
 public key recovery from a message signature, 
 https://bitcoin.stackexchange.com/questions/38351/ecdsa-v-r-s-what-is-v
+
+
+EIP-712 Typed structured data hashing and signing https://eips.ethereum.org/EIPS/eip-712#abstract \
+EIP-712 example https://github.com/ethereum/EIPs/blob/master/assets/eip-712/Example.js \
+json wallet https://docs.ethers.org/v6/api/wallet/#-json-wallets \
+create a json wallet from seed https://gist.github.com/aggre/56c412a3292a55ef61bbe66d615c4735 \
+keystore.json https://ethereum.stackexchange.com/questions/132817/hardhat-contract-deploy-fails-when-using-encrypted-json \
+create an eth private key programmatically https://ethereum.stackexchange.com/questions/82926/how-to-generate-a-new-ethereum-address-and-private-key-from-a-command-line \
+
+ethereum transaction https://ethereum.org/en/developers/docs/transactions/
+
+
 
 # web3
 
