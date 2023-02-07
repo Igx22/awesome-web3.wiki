@@ -147,10 +147,26 @@ ethereum transaction https://ethereum.org/en/developers/docs/transactions/
 
 # web3
 
-web3 and decentralization https://ethereum.org/en/developers/docs/web2-vs-web3/
 Metamask API https://docs.metamask.io/guide/rpc-api.html
+
 Metamask API Playground https://metamask.github.io/api-playground/api-documentation/
 
+## web3 and decentralization
+
+
+web3 and decentralization https://ethereum.org/en/developers/docs/web2-vs-web3/
+
+### The system hierarchy of limitations
+
+1. single server / monolith client-server application :  app server + db
+
+2. distributed architecture \
+    cassandra: CAP; fight network partitins; no single point of failure; \
+    here we do loose: exactly once delivery, ordering \
+    here we tend to build eventually consistent systems
+
+3. decentralization = distributed + NO TRUST \
+    building blocks: DHT (bittorent, ipfs), Blockchain (Consus), SmartContract, GameTheory + Quorum (PoS) + crypto primitives
 
 # bizdev
 
