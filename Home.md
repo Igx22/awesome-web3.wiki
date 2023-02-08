@@ -55,6 +55,7 @@ https://www.testim.io/blog/mocha-for-typescript-testing/
 assertions with chai
 https://stackoverflow.com/questions/21396524/what-is-the-difference-between-assert-expect-and-should-in-chai
 
+Js Map and Typescript Map https://timmousk.com/blog/typescript-map/
 
 # typescript
 
