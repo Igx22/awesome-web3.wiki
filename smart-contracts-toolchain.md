@@ -49,6 +49,12 @@ https://www.youtube.com/watch?v=GPc0t0Swct0
 https://github.com/robertipk/EthersJS
 
 
+using metamask for hardhat node
+https://support.chainstack.com/hc/en-us/articles/4408642503449-Using-MetaMask-with-a-Hardhat-node
+
+hardhat test apis
+https://hardhat.org/hardhat-chai-matchers/docs/reference
+
 # Solidity
 
 
@@ -99,3 +105,6 @@ https://sepoliafaucet.com/
 
 Polygon - Mumbai Testnet
 https://mumbai.polygonscan.com/
+
+eth list of testnets
+https://chainlist.org/?search=goerli&testnets=true
