@@ -1,1 +1,101 @@
-11
+# Ethers
+
+
+ethers call smartcontract 
+https://ethereum.stackexchange.com/questions/127254/how-to-interact-with-a-smart-contract-with-ethers-js \
+https://ethereum.stackexchange.com/questions/99565/how-to-read-public-variable-from-contract-using-ethers-js
+
+ethers provider docs
+https://docs.ethers.org/v5/single-page/#/v5/api/providers/provider/-%23-Provider
+
+React Frameworks for ethers
+https://wagmi.sh/
+
+ethers catch multiple events
+https://ethereum.stackexchange.com/questions/132617/how-to-catch-multiple-events-from-a-single-function-in-the-hardhat-framework
+
+ethers encode struct manually for abi encode
+https://ethereum.stackexchange.com/questions/143741/encode-struct-in-ethers-to-pass-to-a-dynamic-bytes
+
+ethers apis
+https://docs.ethers.org/v4/api.html
+
+
+# Hardhat
+
+hardhat project setup
+https://hardhat.org/hardhat-runner/docs/guides/project-setup
+
+
+hardhat run a single test
+https://ethereum.stackexchange.com/questions/113296/run-a-single-hardhat-test
+
+hardhat chai matchers
+https://hardhat.org/hardhat-chai-matchers/docs/overview
+
+
+hardhat test private functions
+https://github.com/NomicFoundation/hardhat/issues/2645
+https://www.npmjs.com/package/hardhat-exposed
+https://medium.com/@danielque/solidity-unit-testing-internal-functions-4e9a728298a0
+
+
+hardhat tutorial + boilerplate project
+https://hardhat.org/tutorial
+https://github.com/NomicFoundation/hardhat-boilerplate
+
+hardhat sample project + deploy using ethers + read contract using ethers
+https://www.youtube.com/watch?v=GPc0t0Swct0
+https://github.com/robertipk/EthersJS
+
+
+# Solidity
+
+
+solidity uint256 vs uint ; uint256 is better
+https://ethereum.stackexchange.com/questions/43241/why-write-uint256-instead-of-uint-if-theyre-the-same-thing \
+https://medium.com/@mattaereal/jackpot-or-honeypot-a-quick-lesson-on-solcs-uint-and-function-selectors-cc1ea7f6afce
+
+solidity basic library explanation
+https://jeancvllr.medium.com/solidity-tutorial-all-about-libraries-762e5a3692f9
+
+solidity library example
+https://coinsbench.com/solidity-101-introduction-to-libraries-in-solidity-b4555f2e0066
+
+
+solidity append to memory array
+https://stackoverflow.com/questions/71360830/member-push-is-not-available-in-bool-memory-outside-of-storage
+
+solidity add struct from memory to storage
+https://stackoverflow.com/questions/71278876/how-to-pass-array-of-struct-of-type-voter-in-solidity
+
+solidity mappings in depth
+https://medium.com/coinmonks/solidity-tutorial-all-about-mappings-29a12269ee14
+
+solidity EVM intro
+1 https://www.zaryabs.com/the-abcs-of-ethereum-virtual-machine/?ref=decipher-with-zaryab-newsletter
+2 https://www.zaryabs.com/journey-of-smart-contracts-from-solidity-code-to-bytecodes/?ref=decipher-with-zaryab-newsletter
+
+solidity bytecode debugger
+https://www.evm.codes/playground
+
+solidity how to pass multiple parameters
+https://ethereum.stackexchange.com/questions/114393/how-to-split-a-string-in-solidity
+https://docs.ethers.org/v5/api/utils/abi/coder/#AbiCoder-encode
+struct passing by https://github.com/ethers-io/ethers.js/discussions/1301
+
+solidity check signature
+https://github.com/t4sk/hello-erc20-permit/blob/main/test/verify-signature.js
+
+
+IERC20 explained with code
+https://ethereum.org/en/developers/tutorials/erc20-annotated-code/
+
+# Test nets for EVMs
+
+
+Ethereum Sepolia TestNet
+https://sepoliafaucet.com/
+
+Polygon - Mumbai Testnet
+https://mumbai.polygonscan.com/
