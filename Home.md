@@ -1,3 +1,11 @@
+# DeFi
+
+Uniswap V3 concentrated liquidity
+- [https://mirror.xyz/revertfinance.eth/pUufXuRkUHjrV_oq0bq2sunvQ0hz7u529jWDKlQnm-Q](https://mirror.xyz/revertfinance.eth/pUufXuRkUHjrV_oq0bq2sunvQ0hz7u529jWDKlQnm-Q)
+- Paradigm’s article explaining uni-v3 -[https://www.paradigm.xyz/2021/05/liquidity-mining-on-uniswap-v3](https://www.paradigm.xyz/2021/05/liquidity-mining-on-uniswap-v3)
+- Youtube discussion - [https://www.youtube.com/watch?v=52LeGSR2iNs](https://www.youtube.com/watch?v=52LeGSR2iNs)
+
+
 # cryptography
 
 ## crypto primitives
@@ -151,6 +159,10 @@ ethereum transaction https://ethereum.org/en/developers/docs/transactions/
 Metamask API https://docs.metamask.io/guide/rpc-api.html
 
 Metamask API Playground https://metamask.github.io/api-playground/api-documentation/
+
+
+On why DeFi is not reliable
+https://medium.com/@danielque/defi-dependency-hell-meets-finance-b9c3acd44d68
 
 ## web3 and decentralization
 
