@@ -1,4 +1,12 @@
-# Ethers
+# Frontend
+
+React Frameworks for ethers
+https://wagmi.sh/
+
+
+# Backend
+
+## Ethers
 
 
 ethers call smartcontract 
@@ -7,9 +15,6 @@ https://ethereum.stackexchange.com/questions/99565/how-to-read-public-variable-f
 
 ethers provider docs
 https://docs.ethers.org/v5/single-page/#/v5/api/providers/provider/-%23-Provider
-
-React Frameworks for ethers
-https://wagmi.sh/
 
 ethers catch multiple events
 https://ethereum.stackexchange.com/questions/132617/how-to-catch-multiple-events-from-a-single-function-in-the-hardhat-framework
@@ -24,7 +29,7 @@ ethers use local file for private key
 https://ethereum.stackexchange.com/questions/103502/how-to-set-private-key-for-ethers-signer
 
 
-# Hardhat
+## Hardhat
 
 hardhat project setup
 https://hardhat.org/hardhat-runner/docs/guides/project-setup
@@ -58,7 +63,7 @@ https://support.chainstack.com/hc/en-us/articles/4408642503449-Using-MetaMask-wi
 hardhat test apis
 https://hardhat.org/hardhat-chai-matchers/docs/reference
 
-# Solidity
+## Solidity
 
 
 solidity uint256 vs uint ; uint256 is better
@@ -100,7 +105,7 @@ https://github.com/t4sk/hello-erc20-permit/blob/main/test/verify-signature.js
 IERC20 explained with code
 https://ethereum.org/en/developers/tutorials/erc20-annotated-code/
 
-# Test nets for EVMs
+## Test nets for EVMs
 
 
 Ethereum Sepolia TestNet
