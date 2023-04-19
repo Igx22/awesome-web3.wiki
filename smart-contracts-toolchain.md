@@ -28,6 +28,9 @@ https://docs.ethers.org/v4/api.html
 ethers use local file for private key 
 https://ethereum.stackexchange.com/questions/103502/how-to-set-private-key-for-ethers-signer
 
+ethers filter events api
+https://docs.ethers.org/v5/concepts/events/ \
+https://moralis.io/how-to-listen-to-smart-contract-events-using-ethers-js/ 
 
 ## Hardhat
 
