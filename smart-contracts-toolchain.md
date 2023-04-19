@@ -20,6 +20,9 @@ https://ethereum.stackexchange.com/questions/143741/encode-struct-in-ethers-to-p
 ethers apis
 https://docs.ethers.org/v4/api.html
 
+ethers use local file for private key 
+https://ethereum.stackexchange.com/questions/103502/how-to-set-private-key-for-ethers-signer
+
 
 # Hardhat
 
