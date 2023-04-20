@@ -110,6 +110,8 @@ https://ethereum.org/en/developers/tutorials/erc20-annotated-code/
 
 ## Test nets for EVMs
 
+EVM Chain Browser
+https://chainlist.org/
 
 Ethereum Sepolia TestNet
 https://sepoliafaucet.com/
