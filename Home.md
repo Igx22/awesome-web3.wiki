@@ -15,6 +15,10 @@ Uniswap V3 concentrated liquidity
 usually applied only to symmetric secret key
 4 shamir's key split (n of m);  \
 f(slitKey, 5, 2) -> [key1,key2,key3,key4,key5] ; -> only 2 keys are needed so that key2, key3 -> slitKey \
+4.1 shamir's threshold key signatures \
+f(slitKey, 5, 2) -> [key1,key2,key3,key4,key5] ; 2 keys are needed \
+sign(key1, sign(key2, data)) == sign(originalKey, data)
+https://www.jcraige.com/threshold-bls-signatures
 5 diffie-hellman ( tempKey generation based on 2 public keys ) \
 5.1 X3DH - Triple Diffie Hellman \
 6 zero knowledge proofs (very limited) \
