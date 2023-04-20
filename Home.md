@@ -9,21 +9,41 @@ Uniswap V3 concentrated liquidity
 # cryptography
 
 ## crypto primitives
-1 one way hash (i.e md5/sha1), salt hash, hmac \
-2 symmetric encryption (i.e. AES) \
-3 asymmetric encryption, PKI (i.e. RSA, ECC) \
-usually applied only to symmetric secret key
-4 shamir's key split (n of m);  \
+### 1 one way hash (i.e md5/sha1), salt hash, hmac \
+
+### 2 symmetric encryption (i.e. AES) \
+
+### 3 asymmetric encryption, PKI (i.e. RSA, ECC) \
+usually applied only to symmetric secret key \
+
+### 3.1 RSA private signatures
+let {privKey, pubKey} = generateRSAKeyPair();
+let sigData = rsaSign(privKey, data) 
+let signatureValid = checkSigner(pubKey, sigData)
+
+### 3.2 RSA public key encryption
+let {privKey, pubKey} = generateRSAKeyPair();
+let encryptedData = rsaEncrypt(publicKey, data);
+let decryptedData = rsaDecrypt(privateKey, encryptedData);
+
+### 3.3 ECC private signatures
+same as RSA, you can use anything as a privateKey
+
+### 4 shamir's key split (n of m);  \
 f(slitKey, 5, 2) -> [key1,key2,key3,key4,key5] ; -> only 2 keys are needed so that key2, key3 -> slitKey \
-4.1 shamir's threshold key signatures \
+### 4.1 shamir's threshold key signatures \
 f(slitKey, 5, 2) -> [key1,key2,key3,key4,key5] ; 2 keys are needed \
 sign(key1, sign(key2, data)) == sign(originalKey, data)
 https://www.jcraige.com/threshold-bls-signatures
-5 diffie-hellman ( tempKey generation based on 2 public keys ) \
-5.1 X3DH - Triple Diffie Hellman \
-6 zero knowledge proofs (very limited) \
-7 double-ratchet ( temp keychain with forward\backward security) \
-8 BFT \
+
+### 5 diffie-hellman ( tempKey generation based on 2 public keys ) \
+### 5.1 X3DH - Triple Diffie Hellman \
+
+### 6 zero knowledge proofs (very limited) \
+
+### 7 double-ratchet ( temp keychain with forward\backward security) \
+
+### 8 BFT \
 IBFT https://arxiv.org/pdf/2002.03613.pdf
 
 rsa sign and validate demo app
