@@ -5,6 +5,8 @@ Uniswap V3 concentrated liquidity
 - Paradigm’s article explaining uni-v3 -[https://www.paradigm.xyz/2021/05/liquidity-mining-on-uniswap-v3](https://www.paradigm.xyz/2021/05/liquidity-mining-on-uniswap-v3)
 - Youtube discussion - [https://www.youtube.com/watch?v=52LeGSR2iNs](https://www.youtube.com/watch?v=52LeGSR2iNs)
 
+Wormhole cross-chain internals
+https://medium.com/coinmonks/how-do-cross-chain-bridges-work-a-case-on-wormhole-part-1-37c8de2cf2e4
 
 # node.js & js
 
