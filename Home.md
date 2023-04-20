@@ -23,6 +23,8 @@ https://www.jcraige.com/threshold-bls-signatures
 5.1 X3DH - Triple Diffie Hellman \
 6 zero knowledge proofs (very limited) \
 7 double-ratchet ( temp keychain with forward\backward security) \
+8 BFT \
+IBFT https://arxiv.org/pdf/2002.03613.pdf
 
 rsa sign and validate demo app
 https://kjur.github.io/jsrsasign/sample/sample-rsasign.html
