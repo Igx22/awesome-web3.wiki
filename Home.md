@@ -3,6 +3,8 @@
 https://litprotocol.com - share sub-keys in a decentralized network, using threshold signatures \
 https://ssv.network/ - share sub-keys to run eth2 stacking without leaking a single stacker key to participants
 
+https://waku.org/ - encrypted chat , peer-to-peer for delivery, metamask signature used as a password to encrypt pgp pub-private key pair, all user communications are encrypted using this key pair
+
 # DeFi
 
 Uniswap V3 concentrated liquidity
