@@ -1,3 +1,7 @@
+# Recent Protocols
+
+litprotocol.com - share sub-keys in a decentralized network, using threshold signatures
+
 # DeFi
 
 Uniswap V3 concentrated liquidity
