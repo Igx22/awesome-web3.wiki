@@ -1,6 +1,7 @@
 # Recent Protocols
 
-litprotocol.com - share sub-keys in a decentralized network, using threshold signatures
+[litprotocol.com] - share sub-keys in a decentralized network, using threshold signatures
+[https://ssv.network/] - share sub-keys to run eth2 stacking without leaking a single stacker key to participants
 
 # DeFi
 
