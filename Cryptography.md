@@ -2,7 +2,22 @@
 
 ## crypto primitives
 
-### 1 one way hash (i.e md5/sha1), salt hash, hmac 
+### 1 one way hash (i.e md5/sha1)
+
+### 1 hmac, salt hash
+```js
+// client1
+let pass = 'secret';
+let data = { value: 100}
+let hmac = calculateSha256(pass, data);
+// client2
+let pass = 'secret'; // both know the same secret
+let data = { value: 100}; // received
+let expectedHmac = 0xAA; // received
+let isValidHMac = calculateSha256(pass, data) == expectedHmac;
+```
+
+
 
 ### 2 symmetric encryption (i.e. AES) 
 
@@ -24,10 +39,12 @@ same as RSA, you can use anything as a privateKey
 
 ### 4 shamir's key split (n of m);  
 f(slitKey, 5, 2) -> [key1,key2,key3,key4,key5] ; -> only 2 keys are needed so that key2, key3 -> slitKey \
+
 ### 4.1 shamir's threshold key signatures 
 f(slitKey, 5, 2) -> [key1,key2,key3,key4,key5] ; 2 keys are needed \
-sign(key1, sign(key2, data)) == sign(originalKey, data)
-https://www.jcraige.com/threshold-bls-signatures
+sign(key1, sign(key2, data)) == sign(originalKey, data) \
+https://www.jcraige.com/threshold-bls-signatures \
+https://academy.binance.com/en/articles/threshold-signatures-explained 
 
 ### 5 diffie-hellman ( tempKey generation based on 2 public keys ) \]
 ### 5.1 X3DH - Triple Diffie Hellman 
