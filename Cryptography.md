@@ -52,6 +52,8 @@ https://academy.binance.com/en/articles/threshold-signatures-explained
 ### 6 zero knowledge proofs (very limited) 
 
 ### 7 double-ratchet ( temp keychain with forward\backward security) 
+https://www.youtube.com/watch?v=9sO2qdTci-s&t=1s \
+https://nfil.dev/coding/encryption/python/double-ratchet-example/
 
 ### 8 BFT 
 IBFT https://arxiv.org/pdf/2002.03613.pdf
