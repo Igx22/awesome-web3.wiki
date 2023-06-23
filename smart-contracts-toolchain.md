@@ -6,6 +6,22 @@ https://wagmi.sh/
 
 # Backend
 
+## Evm
+
+
+EIP-1271 Standard Signature Validation Method for Contracts
+https://eips.ethereum.org/EIPS/eip-1271
+
+ERC-191: Signed Data Standard
+https://eips.ethereum.org/EIPS/eip-191
+
+EIP-712: Typed structured data hashing and signing
+https://eips.ethereum.org/EIPS/eip-712
+
+
+Ethereum ECC signature is a determenistic thing
+https://github.com/MetaMask/metamask-extension/issues/6180
+
 ## Ethers
 
 
