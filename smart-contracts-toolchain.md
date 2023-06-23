@@ -32,7 +32,31 @@ ethers filter events api
 https://docs.ethers.org/v5/concepts/events/ \
 https://moralis.io/how-to-listen-to-smart-contract-events-using-ethers-js/ 
 
+## Code samples
+
+Hardhat & Smart contracts samples
+https://github.com/mstable/mStable-contracts/blob/master/tasks/deployFeeders.ts \
+https://github.com/bloxapp/ssv-network/tree/main/contracts \
+
+
+JS Code Samples
+https://snyk.io/advisor/npm-package/hardhat/functions/hardhat.ethers.getSigners
+
+diamond storage https://github.com/mudgen/awesome-diamonds
+
+Block chain hello world on cosmos
+https://tutorials.cosmos.network/hands-on-exercise/1-ignite-cli/3-stored-game.html
+
+
 ## Hardhat
+
+
+Hardhat shorthand to hh
+https://hardhat.org/hardhat-runner/docs/guides/command-line-completion
+
+Hardhat a task vs a script
+https://ethereum.stackexchange.com/questions/83656/where-does-the-line-blur-between-a-task-and-a-script-in-hardhat
+
 
 hardhat project setup
 https://hardhat.org/hardhat-runner/docs/guides/project-setup
@@ -67,6 +91,43 @@ hardhat test apis
 https://hardhat.org/hardhat-chai-matchers/docs/reference
 
 ## Solidity
+
+Why we need a solidity 
+https://ethereum.stackexchange.com/questions/3112/what-is-the-merit-of-creating-new-smart-contract-languages-like-solidity-instead?rq=1 \
+and an evm https://ethereum.stackexchange.com/questions/142/what-was-the-reason-to-invent-the-evm \
+
+Spoiler, some EVM Requirements 
+* Small code size (so that very many contracts from many users can be stored by one node)
+* VM security designed around running untrusted code from arbitrary parties
+* Multiple implementations (for cross-checking, and to mitigate developer centralization in the public chain)
+* Perfect determinism (for consensus)
+* Infinite loop resistance
+
+Solidity contract size optimizations
+https://ethereum.org/en/developers/tutorials/downsizing-contracts-to-fight-the-contract-size-limit/
+
+
+Proxies - Open Zeppelin Upgradable Proxy \
+https://blog.logrocket.com/using-uups-proxy-pattern-upgrade-smart-contracts/ \
+https://forum.openzeppelin.com/t/uups-proxies-tutorial-solidity-javascript/7786 \
+https://eips.ethereum.org/EIPS/eip-1967 \
+https://forum.openzeppelin.com/t/when-is-initialize-called/29445
+
+
+Proxies - Open Zeppelin Upgradable Proxy - Reserving space in a smart contract \
+https://docs.openzeppelin.com/upgrades-plugins/1.x/writing-upgradeable#storage-gaps \
+https://ethereum.stackexchange.com/questions/148544/how-many-storage-gaps-to-add-at-the-end-of-base-upgradeable-contracts \
+https://ethereum.stackexchange.com/questions/138622/how-to-make-uups-upgradeable-contracts-modular \
+
+
+Proxies - Transparent Proxy vs Diamond Proxy vs UUPS Proxy
+https://blog.logrocket.com/using-uups-proxy-pattern-upgrade-smart-contracts/
+
+Interfaces - why they are good
+https://ethereum.stackexchange.com/questions/72744/smart-contract-interfacing-best-practices
+
+Open Zeppelin 2 Step Owner
+https://www.rareskills.io/post/openzeppelin-ownable2step
 
 
 solidity uint256 vs uint ; uint256 is better
