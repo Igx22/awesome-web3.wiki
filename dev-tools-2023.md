@@ -6,7 +6,7 @@
 - postman
 - vs code
 - datagrip
-- docker
+- docker (desktop)
 - double commander
 - google chrome with profiles
 - metamask
