@@ -87,6 +87,7 @@ Solidity 0.8 new features https://www.youtube.com/playlist?list=PLO5VPQH6OWdVQwp
 
 Tier1 Lessons (<100usd) https://www.udemy.com/course/blockchain-developer/
 
+Web3 dApp tutorial https://dev.to/edge-and-node/the-complete-guide-to-full-stack-web3-development-4g74
 
 upgradable contracts https://docs.openzeppelin.com/upgrades-plugins/1.x/api-hardhat-upgrades
 
