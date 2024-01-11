@@ -50,6 +50,21 @@ https://academy.binance.com/en/articles/threshold-signatures-explained
 ### 5.1 X3DH - Triple Diffie Hellman 
 
 ### 6 zero knowledge proofs (very limited) 
+A zk-SNARK allows you to generate a proof that some computation has some particular output, in such a way that the proof can be verified extremely quickly even if the underlying computation takes a very long time to run \
+f() is R1CS, uses only add, substract, mul, div operations \
+```js
+// you \
+evaluate ( f(secretData) ) -> fOutput, witness 
+// me \
+check (fOutput, witness) -> true | false 
+```
+https://asecuritysite.com/zero/
+https://crypto.stackexchange.com/questions/37581/why-are-zk-snarks-possible-in-laymans-terms?rq=1
+https://media.consensys.net/introduction-to-zksnarks-with-examples-3283b554fc3b
+https://z.cash/technology/zksnarks/
+https://medium.com/@VitalikButerin/zk-snarks-under-the-hood-b33151a013f6
+https://blog.decentriq.com/zk-snarks-primer-part-one/
+https://crypto.stackexchange.com/questions/37581/why-are-zk-snarks-possible-in-laymans-terms?rq=1
 
 ### 7 double-ratchet ( temp keychain with forward\backward security) 
 https://www.youtube.com/watch?v=9sO2qdTci-s&t=1s \
@@ -57,6 +72,27 @@ https://nfil.dev/coding/encryption/python/double-ratchet-example/
 
 ### 8 BFT 
 IBFT https://arxiv.org/pdf/2002.03613.pdf
+
+
+### 9 Rate Limiter Nullifier
+1 https://rate-limiting-nullifier.github.io/rln-docs/what_is_rln.html
+2 https://mirror.xyz/privacy-scaling-explorations.eth/iCLmH1JVb7fDqp6Mms2NR001m2_n5OOSHsLF2QrxDnQ
+
+Summary
+
+1 you put 10 tokens into my contract \
+2 you make some password on how to get them (let's avoid figuring out which one for simplicity) \
+3 if you want to rate limit yourself to 10 queries per day \
+4 you split your key with shamir secret sharing into 11 out of 20 subkey pieces \
+every your api call contains a subkey \
+5 anyone who gets the call, can reassemble your key if you would make 11 calls and not 10 '
+
+the next day you would rotate the keys '
+
+and we are required to have 2 zk proofs \
+1 that our rate limiting commitment is in a merlke tree of commitments \
+2 that our key part is a part of the bigger key \
+
 
 ## Other 
 
